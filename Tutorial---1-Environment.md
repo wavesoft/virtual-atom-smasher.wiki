@@ -4,7 +4,7 @@ Virtual Atom Smasher (VAS) is a stand-alone Javascript application, therefore yo
 
 Node.js provides the javascript run-time required for some server-side operations, such as building the sources. You can install [node.js from here](https://nodejs.org/).
 
-## Installing LESSC
+## Installing LESS compiler
 
 The CSS sources in the project are quite big and messy, therefore we are using [less](http://lesscss.org/) to simplify this process. You will need the `lessc` compiler. Install it globally in your system using `npm` from node.js:
 
@@ -21,3 +21,30 @@ Node.js provides the `http-server` tool, ready-to-use tool for such purposes. To
 ```bash
 $ npm install http-server -g
 ```
+
+## LiveQ Back-End
+
+The game itself connects to a [LiveQ](https://github.com/wavesoft/LiveQ) back-end that provides the low-level, server-side logic. Setting-up an instance might be tedious, so you could use the production endpoint (unless you are implementing core logic functions).
+
+The endpoint is `ws://test4theory.cern.ch/vas/api/io`. If you want to use that, open your `src/modules/vas/config-debug.js` and change the following line accordingly:
+
+```javascript
+	/**
+	 * API to LiveQ
+	 */
+	'core' : {
+		'socket_url' : 'ws://test4theory.cern.ch/vas/api/io'
+	},
+```
+
+## Testing
+
+You are now ready to test your set-up. Change directory to `src` and run:
+
+```bash
+http-server -c-1
+``
+
+You can now test the game under the url http://127.0.0.1:8080/app-game.html
+
+Ps. The `-c-1` option disables cache, which is particularly useful in this case since browsers tend to aggressively cache static resources.
