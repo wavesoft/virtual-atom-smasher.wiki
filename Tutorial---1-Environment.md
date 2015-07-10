@@ -47,4 +47,6 @@ http-server -c-1
 
 You can now test the game under the url http://127.0.0.1:8080/app-game.html
 
+If you encounter any problem, the javascript console is your friend. Right click on the website and click 'Inspect Element', then switch to the 'Console' tab. Refresh if it's needed.
+
 Ps. The `-c-1` option disables cache, which is particularly useful in this case since browsers tend to aggressively cache static resources.
