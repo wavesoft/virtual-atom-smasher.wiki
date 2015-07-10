@@ -17,9 +17,9 @@ If you think you have done some great work and you would like to share it with t
 Run the following to synchronise your local repository ([Check this for more details](https://help.github.com/articles/syncing-a-fork/)):
 
 ```
-git fetch upstream
+git fetch wavesoft
 git checkout master
-git merge upstream/master
+git merge wavesoft/master
 ```
 
 If you have changed way more than the ones that you should, you might encounter some `conflicts` that you will have to fix manually. This means that some changes that you did cannot be automatically merged by Git and you will need to provide a solution to that.
