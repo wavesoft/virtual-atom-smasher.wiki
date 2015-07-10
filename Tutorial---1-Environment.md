@@ -1,5 +1,3 @@
-# Step 1) Installing a development environment
-
 Virtual Atom Smasher (VAS) is a stand-alone Javascript application, therefore you will need some basic utilities first:
 
 ## Installing Node.js
