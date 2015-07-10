@@ -10,11 +10,11 @@ You can now start developing without fear of breaking anything!
 
 You can now use your repository as any regular git repository. Change, push changes to your repository and commit. 
 
-## Step 3 - Pull Request
+## Step 3 - Pull request
 
 If you think you have done some great work and you would like to share it with the developers, you will need to create a `Pull Request`. To do so, you will first need to make sure that your repository is up-to-date with the upstream. 
 
-Run the following to synchronise your local repository ([Check this for more details](https://help.github.com/articles/syncing-a-fork/):
+Run the following to synchronise your local repository ([Check this for more details](https://help.github.com/articles/syncing-a-fork/)):
 
 ```
 git fetch upstream
@@ -22,5 +22,10 @@ git checkout master
 git merge upstream/master
 ```
 
-If you have changed way more than the ones that you should, you might encounter some collisions that you will have to fix manually. This means that some changes that you did cannot be automatically merged by Git and you will need to provide a solution to that.
+If you have changed way more than the ones that you should, you might encounter some `conflicts` that you will have to fix manually. This means that some changes that you did cannot be automatically merged by Git and you will need to provide a solution to that.
 
+Read [this article on how to resolve conflicts in git](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/).
+
+You are now ready to create a pull request. Synchronise your local changes and go to your github page. From there, click `Create Pull Request`. Write down a short log regarding what you changed and click submit.
+
+We will take care from that point onwards.
