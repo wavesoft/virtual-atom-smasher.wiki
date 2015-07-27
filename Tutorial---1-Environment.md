@@ -12,6 +12,12 @@ The CSS sources in the project are quite big and messy, therefore we are using [
 $ npm install -g less
 ```
 
+***
+
+[[Continue to Tutorial 2|Tutorial-2-Project-Organisation]]
+
+***
+
 ## For the game core developers
 
 **If you are going to create just a game customisation you don't need the following steps, just continue to the next tutorial step**
