@@ -12,7 +12,7 @@ The CSS sources in the project are quite big and messy, therefore we are using [
 $ npm install -g less
 ```
 
-## Install a test server
+## Install a Test Server
 
 VAS will try to download resources dynamically from the web via XHR Requests. Such requests will be blocked if you are browsing the game through the `file:///` protocol. Therefore you will need any WebServer capable of serving static files in order to test your sources.
 
