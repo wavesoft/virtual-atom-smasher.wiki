@@ -42,7 +42,8 @@ The endpoint is `ws://test4theory.cern.ch/vas/api/io`. If you want to use that, 
 You are now ready to test your set-up. Change directory to `src` and run:
 
 ```bash
-http-server -c-1
+$ cd src/
+$ http-server -c-1
 ```
 
 You can now test the game under the url http://127.0.0.1:8080/app-game.html
