@@ -138,3 +138,7 @@ Since there are many different UI components, each one has it's own dedicated `.
  1. `component-` prefix is used for reusable page components.
  2. `overlay-` prefix is used for overlay screens, such as histograms or books.
  3. `screen-` prefix is used for the actual game screens.
+
+***
+
+[[Continue to Tutorial 3|Tutorial-3-Creating-Customisation-Package]]
