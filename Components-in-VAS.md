@@ -4,18 +4,11 @@ This document contains a list with all the UI components currently used in the V
 
 ### screen.courseroom
 
+The screen shown to the user when (s)he selects to see a TootR course.
+
+<img float="right" src="https://raw.githubusercontent.com/wavesoft/virtual-atom-smasher/master/doc/Thumbnails/screen.courseroom.png" />
+
 <table>
-    <tr>
-        <td><img src="https://raw.githubusercontent.com/wavesoft/virtual-atom-smasher/master/doc/Thumbnails/screen.courseroom.png" /></td>
-    </tr>
-    <tr>
-        <td>
-            The screen shown to the user when (s)he selects to see a TootR course.
-        </td>
-    </tr>
-    <tr>
-        <td>
-            <table>
                 <tr>
                     <th>Name:</th>
                     <td><code>screen.courseroom</code></td>
@@ -45,9 +38,6 @@ This document contains a list with all the UI components currently used in the V
                     </td>
                 </tr>
             </table>
-        </td>
-    </tr>
-</table>
 
 ### screen.jobs
 
