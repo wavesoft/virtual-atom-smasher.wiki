@@ -1,6 +1,6 @@
 Before you start contributing to the `Virtual Atom Smasher` game, it might be good idea to introduce you with a couple of terms that you will frequently see. If you want you can skip this chapter, but have it in your bookmarks in case you will need some help.
 
-## AMD Module
+## "AMD Modules"
 
 This project uses [Require.js](http://requirejs.org) in order to organise the big number of components. If you are not familiar with `require.js`, it's an automatic dependency resolution and loading library for javascript. Simply put, it provides the framework to write reusable, "autonomous" javascript modules and it offers the means to describe dependencies between them.
 
