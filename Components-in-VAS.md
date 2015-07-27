@@ -35,7 +35,8 @@ The screen shown to the user when (s)he selects to see a TootR course.
         <th>CSS File:</th>
         <td>
             <code>
-                vas/basic/css/<strong>screen-login.less</strong>
+                 <a href="https://github.com/wavesoft/virtual-atom-smasher/blob/master/src%2Fmodules%2Fvas%2Fbasic%2Fcss%2Fscreen-courseroom.less"
+                >vas/basic/css/<strong>screen-courseroom.less</strong></a>
             </code>
         </td>
     </tr>
@@ -74,7 +75,8 @@ This screen is shown to the user when (s)he submits a job validation. It shows t
         <th>CSS File:</th>
         <td>
             <code>vas/basic/css/
-                <strong>screen-jobs.less</strong>
+                <a href="https://github.com/wavesoft/virtual-atom-smasher/blob/master/src%2Fmodules%2Fvas%2Fbasic%2Fcss%2Fscreen-jobs.less"
+                ><strong>screen-jobs.less</strong></a>
             </code>
         </td>
     </tr>
@@ -113,7 +115,8 @@ This is the landing screen shown to the user when (s)he arrives in the game. Fro
         <th>CSS File:</th>
         <td>
             <code>
-                vas/basic/css/<strong>screen-login.less</strong>
+                <a href="https://github.com/wavesoft/virtual-atom-smasher/blob/master/src%2Fmodules%2Fvas%2Fbasic%2Fcss%2Fscreen-login.less"
+                >vas/basic/css/<strong>screen-login.less</strong></a>
             </code>
         </td>
     </tr>
@@ -152,7 +155,8 @@ This is the splash screen shown during the game initialisation. It has a progres
         <th>CSS File:</th>
         <td>
             <code>
-                vas/basic/css/<strong>screen-progress.less</strong>
+                <a href="https://github.com/wavesoft/virtual-atom-smasher/blob/master/src%2Fmodules%2Fvas%2Fbasic%2Fcss%2Fscreen-progress.less"
+                >vas/basic/css/<strong>screen-progress.less</strong></a>
             </code>
         </td>
     </tr>
