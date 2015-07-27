@@ -1,6 +1,6 @@
 Before you start contributing to the `Virtual Atom Smasher` game, it might be good idea to introduce you with a couple of terms that you will frequently see. If you want you can skip this chapter, but have it in your bookmarks in case you will need some help.
 
-## What are AMD modules?
+## We are using Require.js
 
 This project uses [Require.js](http://requirejs.org) in order to organise the big number of components. If you are not familiar with `require.js`, it's an automatic dependency resolution and loading library for javascript. Simply put, it provides the framework to write reusable, "autonomous" javascript modules and it offers the means to describe dependencies between them.
 
@@ -45,7 +45,7 @@ define([ 'jquery' ], function( $ ) {
 });
 ```
 
-## Where are the VAS modules are located?
+## How the javascript code is organised
 
 Frequently you will need to look for the source of a module... by knowing how the files are organised in the project you can find the `.js` file at no time.
 
@@ -74,9 +74,11 @@ This means, that if you are looking for the `vas/core/registry` module, it shoul
 
 ### External Libraries
 
-It's important to note that all the external libraries are not referred-to with the `extern/` prefix, but rather directly with their name. (For example just `jquery` and not `extern/jquery`). This was done in order to provide backwards-compatibility with older versions of the code and with some external libraries that expect to find the libraries without any prefix.
+It's important to note that all the external libraries are not referred-to with the `extern/` prefix, but rather directly with their name. (For example just `jquery` and not `extern/jquery`). This was done in order to provide backwards-compatibility with older versions of the code and with some external libraries that expect to find the libraries without any prefix. 
 
-Now in their turn, since some libraries have additional resources, such as css files or images, each library is registered as yet another package. Take for example the `quill` library: In the `extern/main.js` file it's registered like this:
+In their turn, since some libraries have additional resources, such as css files or images, each library is registered as yet another package (having their own `css`, `js`, `fonts`, etc. folders). 
+
+Take for example the `quill` library. You can find it's definition in the `extern/main.js`:
 
 ```javascript
 require.config({
@@ -93,7 +95,40 @@ require.config({
 });
 ```
 
-This means that when the dependency `quill` is requested, the file `extern/quill/js/quill-0.19.8.min.js` will be loaded.
+This means that when the dependency `quill` is requested, the file *main* file from the package located in `extern/quill/js` will be loaded. That resolves to: `extern/quill/js/quill-0.19.8.min.js`
 
 But the `quill` library also needs some css definitions. Therefore it's css files are located in the `extern/quill/css` subfolder.
 
+## How the CSS code is organised
+
+We are using [LESS](http://lesscss.org/) as a powerful extension to CSS in order to optimally structure the project code. The entry point to the entire set of stylesheets across the project is located in the `src/app-game.less`. 
+
+This file includes the required CSS/LESS files from the libraries or the `vas/basic/css` module that provide the base game interface implementation. In their turn many of these files may include other dependencies. 
+
+Here is how it looks inside:
+
+```less
+/* Module: vas/basic */
+@import "modules/vas/basic/css/page.less";
+@import "modules/vas/basic/css/screens.less";
+@import "modules/vas/basic/css/transitions.less";
+@import "modules/vas/basic/css/dataviz.less";
+
+/* Module: extern/codemirror */
+@import "modules/extern/codemirror/css/codemirror.css";
+```
+
+The `vas/basic` package organises it's stylesheets in the following files:
+
+ 1. `css/page.less` - Contains the global styles, such as fonts, icons, alerts, buttons, structural components etc.
+ 2. `css/screens.less` - Merges the stylesheets for every individual game screen.
+ 3. `css/transitions.less` - Provides some common CSS3 transition helpers
+ 3. `css/dataviz.less` - Provides the common data visualisation styles (ex. svg plots)
+
+### CSS Files in `vas/basic` package
+
+Since there are many different UI components, each one has it's own dedicated `.less` file, that are merged all together in the `screens.less` file. The naming convention currently used is the following:
+
+ 1. `component-` prefix is used for reusable page components.
+ 2. `overlay-` prefix is used for overlay screens, such as histograms or books.
+ 3. `screen-` prefix is used for the actual game screens.
