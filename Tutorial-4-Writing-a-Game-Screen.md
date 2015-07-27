@@ -11,7 +11,7 @@ define([], function() {
 });
 ```
 
-## Step 2 - Subclass from `vas/core/base/component`
+## Step 2 - Subclass from `Component`
 
 All UI components in the game are derived classes from the base `vas/core/base/component`. Therefore, since we are going to create an UI component, we also need to subclass from that. To do that in javascript you just need to import all the prototype methods from the parent class and to call the parent constructor with the child instance, like this.
 
