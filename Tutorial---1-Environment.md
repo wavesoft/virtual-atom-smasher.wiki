@@ -12,7 +12,11 @@ The CSS sources in the project are quite big and messy, therefore we are using [
 $ npm install -g less
 ```
 
-## Install a Test Server
+## For the game core developers
+
+**If you are going to create just a game customisation you don't need the following steps, just continue to the next tutorial step**
+
+### Install a Test Server
 
 VAS will try to download resources dynamically from the web via XHR Requests. Such requests will be blocked if you are browsing the game through the `file:///` protocol. Therefore you will need any WebServer capable of serving static files in order to test your sources.
 
@@ -22,7 +26,7 @@ Node.js provides the `http-server` tool, ready-to-use tool for such purposes. To
 $ npm install http-server -g
 ```
 
-## LiveQ Back-End
+### LiveQ Back-End
 
 The game itself connects to a [LiveQ](https://github.com/wavesoft/LiveQ) back-end that provides the low-level, server-side logic. Setting-up an instance might be tedious, so you could use the production endpoint (unless you are implementing core logic functions).
 
@@ -37,7 +41,7 @@ The endpoint is `ws://test4theory.cern.ch/vas/api/io`. If you want to use that, 
 	},
 ```
 
-## Testing
+### Testing
 
 You are now ready to test your set-up. Change directory to `src` and run:
 
