@@ -1,10 +1,10 @@
 Virtual Atom Smasher (VAS) is a stand-alone Javascript application, therefore you will need some basic utilities first:
 
-## Installing Node.js
+## Step 1 - Installing Node.js
 
 Node.js provides the javascript run-time required for some server-side operations, such as building the sources. You can install [node.js from here](https://nodejs.org/).
 
-## Installing LESS compiler
+## Step 2 - Installing LESS compiler
 
 The CSS sources in the project are quite big and messy, therefore we are using [less](http://lesscss.org/) to simplify this process. You will need the `lessc` compiler. Install it globally in your system using `npm` from node.js:
 
