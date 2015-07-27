@@ -74,9 +74,9 @@ This screen is shown to the user when (s)he submits a job validation. It shows t
     <tr>
         <th>CSS File:</th>
         <td>
-            <code>vas/basic/css/
+            <code>
                 <a href="https://github.com/wavesoft/virtual-atom-smasher/blob/master/src%2Fmodules%2Fvas%2Fbasic%2Fcss%2Fscreen-jobs.less"
-                ><strong>screen-jobs.less</strong></a>
+                >vas/basic/css/<strong>screen-jobs.less</strong></a>
             </code>
         </td>
     </tr>
@@ -157,6 +157,86 @@ This is the splash screen shown during the game initialisation. It has a progres
             <code>
                 <a href="https://github.com/wavesoft/virtual-atom-smasher/blob/master/src%2Fmodules%2Fvas%2Fbasic%2Fcss%2Fscreen-progress.less"
                 >vas/basic/css/<strong>screen-progress.less</strong></a>
+            </code>
+        </td>
+    </tr>
+</table>
+
+### screen.status
+
+<img src="https://raw.githubusercontent.com/wavesoft/virtual-atom-smasher/master/doc/Thumbnails/screen.status.png" />
+
+This screen should contain all the details about the user, his team, his computing resources and his papers.
+
+<table>
+    <tr>
+        <th>Name:</th>
+        <td><code>screen.status</code></td>
+    </tr>
+    <tr>
+        <th>Base Class:</th>
+        <td>
+            <code>
+                <a href="https://github.com/wavesoft/virtual-atom-smasher/blob/master/src%2Fmodules%2Fvas%2Fcore%2Fjs%2Fbase%2Fcomponent.js#L20"
+                >[vas/core/base/component]<strong>.Component</strong></a>
+            </code>
+        </td>
+    </tr>
+    <tr>
+        <th>Defined In:</th>
+        <td>
+            <code>
+                <a href="https://github.com/wavesoft/virtual-atom-smasher/blob/master/src%2Fmodules%2Fvas%2Fbasic%2Fjs%2Fcomponents%2Fscreen_status.js"
+                >vas/basic/js/<strong>components/screen_status.js</strong></a>
+            </code>
+        </td>
+    </tr>
+    <tr>
+        <th>CSS File:</th>
+        <td>
+            <code>
+                <a href="https://github.com/wavesoft/virtual-atom-smasher/blob/master/src%2Fmodules%2Fvas%2Fbasic%2Fcss%2Fscreen-status.less"
+                >vas/basic/css/<strong>screen-status.less</strong></a>
+            </code>
+        </td>
+    </tr>
+</table>
+
+### screen.tuning
+
+<img src="https://raw.githubusercontent.com/wavesoft/virtual-atom-smasher/master/doc/Thumbnails/screen.tuning.png" />
+
+This is the main game screen from which user changes the monte-carlo parameters (does 'tuning').
+
+<table>
+    <tr>
+        <th>Name:</th>
+        <td><code>screen.tuning</code></td>
+    </tr>
+    <tr>
+        <th>Base Class:</th>
+        <td>
+            <code>
+                <a href="https://github.com/wavesoft/virtual-atom-smasher/blob/master/src%2Fmodules%2Fvas%2Fcore%2Fjs%2Fbase%2Fcomponents.js#L54"
+                >[vas/core/base/components]<strong>.TuningScreen</strong></a>
+            </code>
+        </td>
+    </tr>
+    <tr>
+        <th>Defined In:</th>
+        <td>
+            <code>
+                <a href="https://github.com/wavesoft/virtual-atom-smasher/blob/master/src%2Fmodules%2Fvas%2Fbasic%2Fjs%2Fcomponents%2Fscreen_tuning.js"
+                >vas/basic/js/<strong>components/screen_tuning.js</strong></a>
+            </code>
+        </td>
+    </tr>
+    <tr>
+        <th>CSS File:</th>
+        <td>
+            <code>
+                <a href="https://github.com/wavesoft/virtual-atom-smasher/blob/master/src%2Fmodules%2Fvas%2Fbasic%2Fcss%2Fscreen-tuning2.less"
+                >vas/basic/css/<strong>screen-tuning2.less</strong></a>
             </code>
         </td>
     </tr>
