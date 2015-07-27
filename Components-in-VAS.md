@@ -17,7 +17,7 @@ The screen shown to the user when (s)he selects to see a TootR course.
         <th>Base Class:</th>
         <td>
             <code>
-                (vas/core/base/components)<strong>.LoginScreen</strong>
+                [vas/core/base/components]<strong>.LoginScreen</strong>
             </code>
         </td>
     </tr>
@@ -54,7 +54,7 @@ This screen is shown to the user when (s)he submits a job validation. It shows t
         <th>Base Class:</th>
         <td>
             <code>
-                (vas/core/base/component)<strong>.Component</strong>
+                [vas/core/base/component]<strong>.Component</strong>
             </code>
         </td>
     </tr>
@@ -91,7 +91,7 @@ This is the landing screen shown to the user when (s)he arrives in the game. Fro
         <th>Base Class:</th>
         <td>
             <code>
-                vas/core/base/components<strong>.LoginScreen</strong>
+                [vas/core/base/components]<strong>.LoginScreen</strong>
             </code>
         </td>
     </tr>
