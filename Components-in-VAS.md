@@ -6,11 +6,11 @@ This document contains a list with all the UI components currently used in the V
 
 <table>
     <tr>
+        <td><img src="https://raw.githubusercontent.com/wavesoft/virtual-atom-smasher/master/doc/Thumbnails/screen.courseroom.png" /></td>
+    </tr>
+    <tr>
         <td>
             The screen shown to the user when (s)he selects to see a TootR course.
-        </td>
-        <td rowspan="2">
-            <img src="https://raw.githubusercontent.com/wavesoft/virtual-atom-smasher/master/doc/Thumbnails/screen.courseroom.png" />
         </td>
     </tr>
     <tr>
@@ -95,4 +95,3 @@ This document contains a list with all the UI components currently used in the V
         </td>
     </tr>
 </table>
-
