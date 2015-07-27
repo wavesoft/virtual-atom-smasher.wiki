@@ -24,3 +24,7 @@ http://test4theory.cern.ch/vas/#load=[your-repository]@[your-github-username]
 ```
 
 For example: http://test4theory.cern.ch/vas/#load=vas-customisations@wavesoft
+
+***
+
+[[Continue to Tutorial 4|Tutorial-4-Writing-a-Game-Screen]]
