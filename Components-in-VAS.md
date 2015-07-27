@@ -16,24 +16,24 @@ The screen shown to the user when (s)he selects to see a TootR course.
     <tr>
         <th>Base Class:</th>
         <td>
-            <code>vas/core/base/components
-                <strong>.LoginScreen</strong>
+            <code>
+                vas/core/base/components<strong>.LoginScreen</strong>
             </code>
         </td>
     </tr>
     <tr>
         <th>Defined In:</th>
         <td>
-            <code>vas/basic/js/
-                <strong>components/screen_login.js</strong>
+            <code>
+                vas/basic/js/<strong>components/screen_login.js</strong>
             </code>
         </td>
     </tr>
     <tr>
         <th>CSS File:</th>
         <td>
-            <code>vas/basic/css/
-                <strong>screen-login.less</strong>
+            <code>
+                vas/basic/css/<strong>screen-login.less</strong>
             </code>
         </td>
     </tr>
@@ -53,16 +53,16 @@ This screen is shown to the user when (s)he submits a job validation. It shows t
     <tr>
         <th>Base Class:</th>
         <td>
-            <code>vas/core/base/component
-                <strong>.Component</strong>
+            <code>
+                vas/core/base/component<strong>.Component</strong>
             </code>
         </td>
     </tr>
     <tr>
         <th>Defined In:</th>
         <td>
-            <code>vas/basic/js/
-                <strong>components/screen_jobs.js</strong>
+            <code>
+                vas/basic/js/<strong>components/screen_jobs.js</strong>
             </code>
         </td>
     </tr>
@@ -90,24 +90,24 @@ This is the landing screen shown to the user when (s)he arrives in the game. Fro
     <tr>
         <th>Base Class:</th>
         <td>
-            <code>vas/core/base/components
-                <strong>.LoginScreen</strong>
+            <code>
+                vas/core/base/components<strong>.LoginScreen</strong>
             </code>
         </td>
     </tr>
     <tr>
         <th>Defined In:</th>
         <td>
-            <code>vas/basic/js/
-                <strong>components/screen_login.js</strong>
+            <code>
+                vas/basic/js/<strong>components/screen_login.js</strong>
             </code>
         </td>
     </tr>
     <tr>
         <th>CSS File:</th>
         <td>
-            <code>vas/basic/css/
-                <strong>screen-login.less</strong>
+            <code>
+                vas/basic/css/<strong>screen-login.less</strong>
             </code>
         </td>
     </tr>
