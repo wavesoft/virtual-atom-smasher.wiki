@@ -6,7 +6,7 @@ This document contains a list with all the UI components currently used in the V
 
 The screen shown to the user when (s)he selects to see a TootR course.
 
-<img float="right" src="https://raw.githubusercontent.com/wavesoft/virtual-atom-smasher/master/doc/Thumbnails/screen.courseroom.png" />
+<img style="float: right" src="https://raw.githubusercontent.com/wavesoft/virtual-atom-smasher/master/doc/Thumbnails/screen.courseroom.png" />
 
 <table>
                 <tr>
