@@ -8,6 +8,18 @@ The template files are usually located in the `src/tpl` folder, so let's start b
 <div class="floating-text">{{message}}</div>
 ```
 
+Update your stylesheet with the following class:
+
+```css
+.floating-text {
+	font-size: 24px;
+	left: 10px;
+	top: 10px;
+	font-weight: bold;
+	position: absolute;
+}
+```
+
 ## Step 2 - Loading the template
 
 In order to be able to use your template you will need to feed it in the template engine. To do so, you will first need to load it's contents in a buffer and then call the `.loadTemplate( buffer )` method to load it.
