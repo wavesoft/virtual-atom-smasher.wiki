@@ -112,7 +112,7 @@ define([ 'require', 'vas/core/base/components', 'vas/core/registry' ], function(
 });
 ```
 
-## Step 6 - Putting the styles in a CSS
+## Step 6 - Using CSS
 
 It might be ok to use the `.css()` function to style a simple DOM element, but when things get complicated, you are definitely going to need a `.css` document for that. 
 
