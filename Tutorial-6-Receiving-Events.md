@@ -38,5 +38,16 @@ For our clean-up animation we are going to hide the message label with a fade-ou
    }
 ```
 
+It is important to also listen for the `onWillShow` event, so we show the label again, before showing the actual game screen:
+
+```javascript
+   MyBackdrop.prototype.onWillShow = function( cb ) {
+      // Show label
+      this.select(".floating-text").show();
+      // Fire callback
+      cb();
+   }
+```
+
 ## Step 2 - 
 
