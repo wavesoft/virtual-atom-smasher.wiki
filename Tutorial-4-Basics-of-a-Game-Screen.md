@@ -129,7 +129,7 @@ Create a new file in `src/css/backdrop.less` and move the CSS information there:
 
 Don't forget to import your customisation in the main `src/css/style.less` file:
 
-```
+```less
 @import "backdrop.less";
 ```
 
