@@ -21,7 +21,7 @@ Don't forget to update the `src/main.js` file in order to load your custom scree
 define(
    [
       // Write your dependencies here
-      "./src/main.js"
+      "./js/custom_screen.js"
    ],function(
       // Not really useful, because the module is not
       // loading anything, so just ignore it.
