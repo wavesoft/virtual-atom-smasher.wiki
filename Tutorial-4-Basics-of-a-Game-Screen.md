@@ -86,6 +86,8 @@ define([ 'vas/core/base/components', 'vas/core/registry' ], function( C, R ) {
 });
 ```
 
+*NOTE:* The `hostDOM` argument is jQuery-wrapped, which mans that you can use it as-is in all the jQuery functions.
+
 ## Step 5 - Putting a custom image
 
 Ok, we can use resources hosted by the project, or externally in another source, but how could you use resources that you have uploaded yourself?
@@ -110,7 +112,39 @@ define([ 'require', 'vas/core/base/components', 'vas/core/registry' ], function(
 });
 ```
 
+## Step 6 - Putting the styles in a CSS
+
+It might be ok to use the `.css()` function to style a simple DOM element, but when things get complicated, you are definitely going to need a `.css` document for that. 
+
+When the customisation is loaded, the VAS engine will load the customisation stylesheet from `src/css/style.css`. So let's try to move the style information from the javascript code to a new `.less` file.
+
+Create a new file in `src/css/backdrop.less` and move the CSS information there:
+
+```less
+.custom-backdrop {
+   background-image: url(../img/background.jpg);
+   background-size: cover;
+}
+```
+
+You can now change the javascript file to this:
+
+```javascript
+define([ 'require', 'vas/core/base/components', 'vas/core/registry' ], function( require, C, R ) {
+   var MyBackdrop = function( hostDOM ) {
+      // 2) Call parent constructor
+      C.Backdrop.call(this, hostDOM);
+      // 4) Style the component
+      hostDOM.addClass("custom-backdrop");
+   }
+   // 1) Import parent component prototype methods
+   MyBackdrop.prototype = Object.create( C.Backdrop.prototype );
+   // 3) Register component
+   R.registerComponent( "backdrop.login", MyBackdrop );
+});
+```
+
 
 ***
 
-[[Continue to Tutorial 5|Tutorial-4-Basics-of-a-Game-Screen]]
+[[Continue to Tutorial 5|Tutorial-5-Using-Templates]]
