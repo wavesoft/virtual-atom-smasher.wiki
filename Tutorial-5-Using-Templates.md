@@ -50,3 +50,7 @@ define([ 'require', 'vas/core/base/components', 'vas/core/registry', 'text!../tp
    R.registerComponent( "backdrop.login", MyBackdrop );
 });
 ```
+
+***
+
+[[Continue to Tutorial 6|Tutorial-6-Receiving-Events]]
