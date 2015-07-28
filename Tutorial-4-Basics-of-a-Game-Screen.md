@@ -22,10 +22,10 @@ define(
    [
       // Write your dependencies here
       "./js/custom_screen.js"
-   ],function(
-      // Not really useful, because the module is not
-      // loading anything, so just ignore it.
-   ) {
+   ],
+   // It's not really useful to add an argument in the function, since
+   // our module is not returning anything, so just ignore it for now...
+   function( ) {
    ...
 ```
 
