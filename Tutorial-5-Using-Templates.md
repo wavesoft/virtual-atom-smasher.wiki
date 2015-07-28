@@ -132,8 +132,8 @@ define([ 'require', 'vas/core/base/components', 'vas/core/registry', 'text!../tp
       // Move label with the mouse cursor
       $(window).mousemove((function(e) {
          this.select(".floating-text").css({
-            'left': e.offsetX,
-            'top': e.offsetY,
+            'left': e.clientX,
+            'top': e.clientY,
          });
       }).bind(this));
 
