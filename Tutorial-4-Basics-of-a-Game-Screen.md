@@ -19,14 +19,14 @@ Don't forget to update the `src/main.js` file in order to load your custom scree
 
 ```javascript
 define(
-	[
-		// Write your dependencies here
-                "./src/main.js"
-	],function(
-                // Not really useful, because the module is not
-                // loading anything, so just ignore it.
-	) {
-	...
+   [
+      // Write your dependencies here
+      "./src/main.js"
+   ],function(
+      // Not really useful, because the module is not
+      // loading anything, so just ignore it.
+   ) {
+   ...
 ```
 
 ## Step 2 - Subclass from `Component`
