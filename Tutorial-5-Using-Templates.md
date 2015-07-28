@@ -61,6 +61,89 @@ define([ 'require', 'vas/core/base/components', 'vas/core/registry', 'text!../tp
 });
 ```
 
+## Step 3 - Saying hello
+
+You can use the method `.setViewData( key, value )` to update the view data. Be aware that you will need to call the `.renderView()` method in order to reflect the changes.
+
+```javascript
+define([ 'require', 'vas/core/base/components', 'vas/core/registry', 'text!../tpl/backdrop.html' ], 
+       function( require, C, R, Template ) {
+
+   var MyBackdrop = function( hostDOM ) {
+      C.Backdrop.call(this, hostDOM);
+      hostDOM.addClass("custom-backdrop");
+
+      // Load template to the template engine
+      this.loadTemplate( Template );
+      // Update view data
+      this.setViewData("message", "Hello world!");
+      // Render view
+      this.renderView();
+
+   }
+
+   MyBackdrop.prototype = Object.create( C.Backdrop.prototype );
+   R.registerComponent( "backdrop.login", MyBackdrop );
+});
+```
+
+## Step 4 - Making it iteractive
+
+In order to make something more interesting and to demonstrate how to handle DOM events, let's make the message label follow the mouse pointer.
+
+First of all, we are going to listen for mouse movement events in the window element.
+
+```javascript
+$(window).mousemove((function(e) {
+   // Mouse moved
+}).bind(this));
+```
+
+Note the `.bind()` method. This makes the `this` instance reference available inside the event handling method.
+
+And we are going to change the location of the message label when that event is fired. In order to access the template's DOM element we can use the `.select( "selector" )` method:
+
+```javascript
+$(window).mousemove((function(e) {
+   this.select(".floating-text").css({
+      'left': e.offsetX,
+      'top': e.offsetY,
+   });
+}).bind(this));
+```
+
+So far we have something like this:
+
+```javascript
+define([ 'require', 'vas/core/base/components', 'vas/core/registry', 'text!../tpl/backdrop.html' ], 
+       function( require, C, R, Template ) {
+
+   var MyBackdrop = function( hostDOM ) {
+      C.Backdrop.call(this, hostDOM);
+      hostDOM.addClass("custom-backdrop");
+
+      // Load template to the template engine
+      this.loadTemplate( Template );
+      // Update view data
+      this.setViewData("message", "Hello world!");
+      // Render view
+      this.renderView();
+
+      // Move label with the mouse cursor
+      $(window).mousemove((function(e) {
+         this.select(".floating-text").css({
+            'left': e.offsetX,
+            'top': e.offsetY,
+         });
+      }).bind(this));
+
+   }
+
+   MyBackdrop.prototype = Object.create( C.Backdrop.prototype );
+   R.registerComponent( "backdrop.login", MyBackdrop );
+});
+```
+
 ***
 
 [[Continue to Tutorial 6|Tutorial-6-Receiving-Events]]
