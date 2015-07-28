@@ -5,9 +5,7 @@ After some time you will realise that its rather difficult to keep-up with hand-
 The template files are usually located in the `src/tpl` folder, so let's start by creating a new template file. Create the file `src/tpl/backdrop.html` with the following content:
 
 ```html
-<div class="custom-backdrop">
-
-</div>
+<div class="floating-text">{{message}}</div>
 ```
 
 ## Step 2 - Loading the template
