@@ -29,7 +29,7 @@ define(
    ...
 ```
 
-## Step 2 - Subclass from `Component`
+## Step 2 - Subclass from `Backdrop`
 
 All UI components in the game are derived classes from a base class that provides the interface for implementing the screen view. In our case, the `backdrop.login` screen is derived from the `Backdrop` class exposed by the `vas/core/base/components` module.
 
