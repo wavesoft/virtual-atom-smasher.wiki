@@ -8,7 +8,7 @@ The template files are usually located in the `src/tpl` folder, so let's start b
 <div class="floating-text">{{message}}</div>
 ```
 
-Update your stylesheet with the following class:
+Also update your stylesheet with the following class:
 
 ```css
 .floating-text {
