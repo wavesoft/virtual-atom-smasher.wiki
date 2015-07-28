@@ -13,6 +13,8 @@ The first kind of events are just component methods, prefixed with `onXXXX`, for
 
 Additional `onXXXX` methods are defined in the base classes of various screens.
 
+The second kind of events are triggered using the `.trigger( eventName, [[arguments] ... ] )` method.
+
 ## Step 1 - Listening for a game engine event
 
 It is very common to initialise a screen before displaying it, or to clean it up after it's destruction. To handle such cases you will need to override the appropriate method.
