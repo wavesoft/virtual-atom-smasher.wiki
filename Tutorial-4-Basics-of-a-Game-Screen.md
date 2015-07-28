@@ -127,6 +127,12 @@ Create a new file in `src/css/backdrop.less` and move the CSS information there:
 }
 ```
 
+Don't forget to import your customisation in the main `src/css/style.less` file:
+
+```
+@import "backdrop.less";
+```
+
 You can now change the javascript file to this:
 
 ```javascript
@@ -144,6 +150,7 @@ define([ 'require', 'vas/core/base/components', 'vas/core/registry' ], function(
 });
 ```
 
+*NOTE:* Don't forget to re-build the `.css` file using the `update-css.sh` script in the customisations root folder.
 
 ***
 
