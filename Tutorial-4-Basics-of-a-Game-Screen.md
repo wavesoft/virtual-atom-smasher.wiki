@@ -77,7 +77,7 @@ define([ 'vas/core/base/components', 'vas/core/registry' ], function( C, R ) {
       // 2) Call parent constructor
       C.Backdrop.call(this, hostDOM);
       // 4) Style the component
-      hostDOM.css("background-image", "modules/vas/basic/img/blackboard.jpg");
+      hostDOM.css("background-image", "url(modules/vas/basic/img/blackboard.jpg)");
    }
    // 1) Import parent component prototype methods
    MyBackdrop.prototype = Object.create( C.Backdrop.prototype );
@@ -89,3 +89,28 @@ define([ 'vas/core/base/components', 'vas/core/registry' ], function( C, R ) {
 ## Step 5 - Putting a custom image
 
 Ok, we can use resources hosted by the project, or externally in another source, but how could you use resources that you have uploaded yourself?
+
+Find an image that you like and place it in the `src/img` folder of your customisations repository. Let's say that you called that image `background.jpg`.
+
+We are going to use the `require` dependency, that provides the mechanism to automatically discover the URL of our new image:
+
+```javascript
+define([ 'require', 'vas/core/base/components', 'vas/core/registry' ], function( require, C, R ) {
+   var MyBackdrop = function( hostDOM ) {
+      // 2) Call parent constructor
+      C.Backdrop.call(this, hostDOM);
+      // 4) Style the component
+      hostDOM.css("background-image", "url(" + require.toUrl('../img/background.jpg') + ")");
+      hostDOM.css("background-size", "cover");
+   }
+   // 1) Import parent component prototype methods
+   MyBackdrop.prototype = Object.create( C.Backdrop.prototype );
+   // 3) Register component
+   R.registerComponent( "backdrop.login", MyBackdrop );
+});
+```
+
+
+***
+
+[[Continue to Tutorial 5|Tutorial-4-Basics-of-a-Game-Screen]]
