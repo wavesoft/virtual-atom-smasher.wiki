@@ -25,6 +25,8 @@ http://test4theory.cern.ch/vas/#load=[your-repository]@[your-github-username]
 
 For example: http://test4theory.cern.ch/vas/#load=vas-customisations@wavesoft
 
+*NOTE:* Bookmark your link, you are going to use it frequently through this tutorial.
+
 ***
 
 [[Continue to Tutorial 4|Tutorial-4-Basics-of-a-Game-Screen]]
