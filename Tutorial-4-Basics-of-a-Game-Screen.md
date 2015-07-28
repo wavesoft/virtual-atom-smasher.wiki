@@ -4,13 +4,29 @@ In this section we are going to rewrite the log-in screen background, just to fa
 
 ## Step 1 - Create an empty definition
 
-We are going to start from scratch, therefore you will need to start with an empty definition file. As all the AMD modules, you will need to start with an empty AMD definition:
+We are going to start from scratch, therefore you will need to start with an empty definition file. As all the AMD modules, you will need to start with an empty AMD definition.
+
+Start by pasting the following text in the file `src/js/custom_screen.js` in your customisations repository:
 
 ```javascript
 define([], function() {
    var MyBackdrop = function() {
    }
 });
+```
+
+Don't forget to update the `src/main.js` file in order to load your custom screen upon loading the customisations package:
+
+```javascript
+define(
+	[
+		// Write your dependencies here
+                "./src/main.js"
+	],function(
+                // Not really useful, because the module is not
+                // loading anything, so just ignore it.
+	) {
+	...
 ```
 
 ## Step 2 - Subclass from `Component`
