@@ -69,3 +69,7 @@ define([ 'vas/core/base/components', 'vas/core/registry' ], function( C, R ) {
    R.registerComponent( "backdrop.login", MyBackdrop );
 });
 ```
+
+## Step 5 - Putting a custom image
+
+Ok, we can use resources hosted by the project, or externally in another source, but how could you use resources that you have uploaded yourself?
