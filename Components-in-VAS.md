@@ -1,4 +1,6 @@
-This document contains a list with all the UI components currently used in the Virtual Atom Smasher game.
+This document contains a list with all the UI components currently used in the Virtual Atom Smasher game. 
+
+You can also find the javascript API documentation of all the base classes here: http://wavesoft.github.io/doc/vas/module-core_base_components.html
 
 
 
