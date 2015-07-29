@@ -74,7 +74,7 @@ The sub-folders commonly found in a package are the following:
  2. __`/css`__ - Where the CSS styling files are located
  3. __`/img`__ - Where the images are located
  4. __`/fonts`__ - Where the WebFonts are located
- 5. __`/css`__ - Where the CSS styling files are located
+ 5. __`/tpl`__ - Where the view `.html` templates are located
 
 This means, that if you are looking for the `vas/core/registry` module, it should be located on the `vas/core` package, and the `registry.js` should be located in it's `js` folder : __`vas/core/js/registry.js`__
 
