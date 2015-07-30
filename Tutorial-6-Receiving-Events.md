@@ -53,4 +53,12 @@ It is important to also listen for the `onWillShow` event, so we show the label 
 
 ## Step 2 - Triggering Events
 
-You can trigger an event using the [`.trigger`](http://wavesoft.github.io/doc/vas/module-core_util_event_base-EventBase.html#trigger) function. 
+You can trigger an event using the [`.trigger`](http://wavesoft.github.io/doc/vas/module-core_util_event_base-EventBase.html#trigger) function. For example:
+
+```javascript
+   this.select("button.logout").click((function() {
+      this.trigger("logout");
+   }).bind(this));
+```
+
+You can see a list of all the accepted events of every base class in the events section of the documentation (for example [the RunningScreen](http://wavesoft.github.io/doc/vas/module-core_base_components-RunningScreen.html#event:abortRun) )
