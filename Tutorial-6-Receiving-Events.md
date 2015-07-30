@@ -61,4 +61,8 @@ You can trigger an event using the [`.trigger`](http://wavesoft.github.io/doc/va
    }).bind(this));
 ```
 
-You can see a list of all the accepted events of every base class in the events section of the documentation (for example [the RunningScreen](http://wavesoft.github.io/doc/vas/module-core_base_components-RunningScreen.html#event:abortRun) )
+You can see a list of all the accepted events of every base class in the events section of the documentation (for example [the RunningScreen](http://wavesoft.github.io/doc/vas/module-core_base_components-RunningScreen.html#event:abortRun))
+
+***
+
+[[Continue to Tutorial 7|Tutorial-7-Creating-sub-components]]
