@@ -5,11 +5,11 @@ There are two kinds of events in a typical VAS component:
 
 The first kind of events are just component methods, prefixed with `onXXXX`, for example:
 
-* `onShown()` - Called when the component is shown
-* `onWillShow( callback )` - Called when the component is about to be shown. The callback function should be called when the component is ready to be shown.
-* `onHidden()` - Called when the component is hidden
-* `onWillHide( callback )` - Called when the component is about to be hidden. The callback function should be called when the component is ready to be hidden.
-* `onResize( width, height )` - Called when the component is resized
+* [`onShown()`](http://wavesoft.github.io/doc/vas/module-core_base_component-Component.html#onShown) - Called when the component is shown
+* [`onWillShow( callback )`](http://wavesoft.github.io/doc/vas/module-core_base_component-Component.html#onWillShow) - Called when the component is about to be shown. The callback function should be called when the component is ready to be shown.
+* [`onHidden()`](](http://wavesoft.github.io/doc/vas/module-core_base_component-Component.html#onHidden) - Called when the component is hidden
+* [`onWillHide( callback )`](](http://wavesoft.github.io/doc/vas/module-core_base_component-Component.html#onWillHide) - Called when the component is about to be hidden. The callback function should be called when the component is ready to be hidden.
+* [`onResize( width, height )`](](http://wavesoft.github.io/doc/vas/module-core_base_component-Component.html#onResize) - Called when the component is resized
 
 Additional `onXXXX` methods are defined in the base classes of various screens.
 
