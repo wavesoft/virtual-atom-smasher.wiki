@@ -2,17 +2,27 @@ When your views are becoming more complex, it's usually a good idea to start bre
 
 ## Step 1 - Create a DOM Container
 
-The first thing you will need to do is to allocate some space for the new component. If you are using a view, create a placeholder element:
+The first thing you will need to do is to allocate some space for the new component. For our example, we are going to put a 3D spinning globe as a background.  
+
+To start with, add a new element in your template:
 
 ```html
-<div class="com-placeholder">
+<div class="globe-host">
 </div>
 ```
 
-Or create dynamically create a new element like this:
+And update it's style in order to be always centered:
 
-```javascript
-var placeholderDom = $('<div></div>');
+```less
+.globe-host {
+   position: absolute;
+   left: 50%; top: 50%;
+   width: 500px;
+   height: 500px;
+   transform: translateX(-250px) translateY(-250px);
+   -webkit-transform: translateX(-250px) translateY(-250px);
+   -moz-transform: translateX(-250px) translateY(-250px);
+}
 ```
 
 This element is going to be used by the component to build it's 
