@@ -32,6 +32,17 @@ Having your container ready, we are going to instantiate a globe component insid
 var com = R.instanceComponent( "widget.globe3d", this.select(".globe-host") );
 ```
 
+In addition, you will need to forward the UI events (ex. onWillShow, onShown, etc..) to the globe. To do so, you can use the function [`.forwardVisualEvents( component )`](http://wavesoft.github.io/doc/vas/module-core_base_component-Component.html#forwardVisualEvents).
+
+So, your code should look like this:
+
+```javascript
+// Instantiate a globe component
+var com = R.instanceComponent( "widget.globe3d", this.select(".globe-host") );
+// Forward visual events arriving in my component to the globe
+this.forwardVisualEvents( com );
+```
+
 ***
 
 [[Continue to Tutorial 8|Tutorial-8-Processing-histogram-data]]
