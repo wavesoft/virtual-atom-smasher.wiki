@@ -17,22 +17,19 @@ And update it's style in order to be always centered:
 .globe-host {
    position: absolute;
    left: 50%; top: 50%;
-   width: 500px;
-   height: 500px;
+   width: 500px; height: 500px;
    transform: translateX(-250px) translateY(-250px);
    -webkit-transform: translateX(-250px) translateY(-250px);
    -moz-transform: translateX(-250px) translateY(-250px);
 }
 ```
 
-This element is going to be used by the component to build it's 
-
 ## Step 2 - Instance your component
 
-Having your container ready, you can now instance your component:
+Having your container ready, we are going to instantiate a globe component inside that container:
 
 ```javascript
-var com = R.instanceComponent( "component.name", placeholderDOM );
+var com = R.instanceComponent( "widget.globe3d", this.select(".globe-host") );
 ```
 
 ***
