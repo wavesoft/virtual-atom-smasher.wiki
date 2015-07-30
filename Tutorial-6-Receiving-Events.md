@@ -51,5 +51,6 @@ It is important to also listen for the `onWillShow` event, so we show the label 
    }
 ```
 
-## Step 2 - 
+## Step 2 - Triggering Events
 
+You can trigger an event using the [`.trigger`](http://wavesoft.github.io/doc/vas/module-core_util_event_base-EventBase.html#trigger) function. 
