@@ -13,7 +13,22 @@ The first kind of events are just component methods, prefixed with the name `on`
 
 Additional `onXXXX` methods are defined in the base classes of various screens.
 
-The second kind of events are triggered using the `.trigger( eventName, [[arguments] ... ] )` method.
+The second kind of events are triggered using the `.trigger` method available from the base component class. Such events are component-specific. The footprint of the trigger function is the following:
+```
+trigger( eventName, [[arguments] ... ] )`
+```
+
+For example, `overlay` components can be hidden by triggering the `hide` event:
+
+```javascript
+   ...
+   // Listen for click events on the 'hide' button
+   this.select("button.hide).click((function() {
+      // Trigger the hide event
+      this.trigger("hide");
+   }).bind(this));
+   ...
+```
 
 ## Step 1 - Listening for a game engine event
 
