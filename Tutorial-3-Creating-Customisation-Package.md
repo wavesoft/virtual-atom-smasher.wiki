@@ -20,10 +20,20 @@ Write a comment describing your actions, commit and synchronise with the Github 
 
 You can see your customisations right away, by visiting this url: 
 ```
-http://test4theory.cern.ch/vas/#load=[your-repository]@[your-github-username]
+http://test4theory.cern.ch/vas/#load=[your-github-username]
 ```
 
-For example: http://test4theory.cern.ch/vas/#load=vas-customisations@wavesoft
+For example: http://test4theory.cern.ch/vas/#load=wavesoft
+
+If you are using a different name for your Github repository use this url:
+```
+http://test4theory.cern.ch/vas/#load=[your-github-username]/[your-github-repository]
+```
+
+You can also specify a particular tag:
+```
+http://test4theory.cern.ch/vas/#load=[your-github-username]/[your-github-repository]/[tag]
+```
 
 *NOTE:* Bookmark your link, you are going to use it frequently through this tutorial.
 
