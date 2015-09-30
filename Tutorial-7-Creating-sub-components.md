@@ -26,21 +26,32 @@ And update it's style in order to be always centered:
 
 ## Step 2 - Instance your component
 
-Having your container ready, we are going to instantiate a globe component inside that container:
+Having your container ready, we are going to instantiate a globe component inside that container. To do so, we are going to use the [`.instanceComponent( component, parentDOM )`](http://wavesoft.github.io/doc/vas/module-core_registry.html#.instanceComponent) method of the `vas/core/registry` module:
 
 ```javascript
 var com = R.instanceComponent( "widget.globe3d", this.select(".globe-host") );
 ```
 
-In addition, you will need to forward the UI events (ex. onWillShow, onShown, etc..) to the globe. To do so, you can use the function [`.forwardVisualEvents( component )`](http://wavesoft.github.io/doc/vas/module-core_base_component-Component.html#forwardVisualEvents).
+This new component is now _unbound_, which means that it will not receive any of the default events (ex. onWillShow, onShown, etc..). Therefore, we will need to forward the UI events of our current to the globe. 
 
-So, your code should look like this:
+We will use the function [`.forwardVisualEvents( component )`](http://wavesoft.github.io/doc/vas/module-core_base_component-Component.html#forwardVisualEvents) to forward the core, visual events.
+
+So far, your code should look like this:
 
 ```javascript
 // Instantiate a globe component
 var com = R.instanceComponent( "widget.globe3d", this.select(".globe-host") );
 // Forward visual events arriving in my component to the globe
 this.forwardVisualEvents( com );
+```
+
+Keep in mind that the `forwardVisualEvents` function forwards only the `onWillShow`, `onShown`, `onWillHide`, `onHidden` and `onResize` events. If you want to forward additional events to the component you can use the [`forwardEvents`](http://wavesoft.github.io/doc/vas/module-core_base_component-Component.html#forwardEvents) method of the component.
+
+For example:
+
+```javascript
+// Forward additional events
+this. forwardEvents( com, 'onConfigUpdate' );
 ```
 
 ***
