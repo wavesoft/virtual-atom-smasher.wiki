@@ -23,7 +23,7 @@ For example, `overlay` components can be hidden by triggering the `hide` event:
 ```javascript
    ...
    // Listen for click events on the 'hide' button
-   this.select("button.hide).click((function() {
+   this.select("button.hide").click((function() {
       // Trigger the hide event
       this.trigger("hide");
    }).bind(this));
